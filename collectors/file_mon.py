@@ -1,0 +1,46 @@
+from pathlib import Path
+import queue
+from typing import Any
+from watchdog.events import FileSystemEvent, FileSystemEventHandler
+from watchdog.observers import Observer
+
+from db.database import now_iso
+
+
+class _EDRFileHandler(FileSystemEventHandler):
+    def __init__(self, event_queue: queue.Queue[dict[str, Any]]) -> None:
+        self.event_queue = event_queue
+
+    def _push(self, event_type: str, event: FileSystemEvent) -> None:
+        dest = getattr(event, "dest_path", None)
+        self.event_queue.put(
+            {
+                "timestamp": now_iso(),
+                "event_type": event_type,
+                "src_path": str(event.src_path),
+                "dest_path": str(dest) if dest else None,
+                "is_directory": bool(event.is_directory),
+            }
+        )
+
+    def on_created(self, event: FileSystemEvent) -> None:
+        self._push("created", event)
+
+    def on_modified(self, event: FileSystemEvent) -> None:
+        self._push("modified", event)
+
+    def on_moved(self, event: FileSystemEvent) -> None:
+        self._push("moved", event)
+
+    def on_deleted(self, event: FileSystemEvent) -> None:
+        self._push("deleted", event)
+
+
+def start_file_watcher(watch_dir: str | Path, event_queue: queue.Queue[dict[str, Any]]) -> Observer:
+    target = Path(watch_dir)
+    target.mkdir(parents=True, exist_ok=True)
+
+    observer = Observer()
+    observer.schedule(_EDRFileHandler(event_queue), str(target), recursive=True)
+    observer.start()
+    return observer
