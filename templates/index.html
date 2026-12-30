@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mini-EDR | Live Endpoint Dashboard</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <header class="navbar">
+        <div class="brand">
+            <span class="dot"></span>
+            <h1>Mini-EDR <span>Live Console</span></h1>
+        </div>
+        <div class="status-pill" id="connection-status">Monitoring Active</div>
+    </header>
+
+    <main class="container">
+        <div id="toast" class="toast hidden"></div>
+
+        <!-- Manual / Auto Mode Bar -->
+        <section class="card mode-bar">
+            <div class="mode-info">
+                <strong>Response Mode:</strong>
+                <span id="current-mode-badge" class="badge badge-low">MANUAL</span>
+                <span id="current-auto-action" class="subtext">(Auto Action: SUSPEND)</span>
+            </div>
+            <div class="mode-controls">
+                <select id="mode-select">
+                    <option value="manual">Manual Mode</option>
+                    <option value="auto">Auto Mode (CRITICAL)</option>
+                </select>
+                <select id="auto-action-select">
+                    <option value="suspend">Auto: Suspend</option>
+                    <option value="kill">Auto: Kill</option>
+                </select>
+                <button class="btn btn-resume" onclick="updateResponseMode()">Apply Mode</button>
+            </div>
+        </section>
+
+        <!-- Top KPI Cards -->
+        <section class="stats-grid">
+            <div class="card stat-card">
+                <p class="label">CPU Usage</p>
+                <h2 id="cpu-val">0%</h2>
+            </div>
+            <div class="card stat-card">
+                <p class="label">RAM Usage</p>
+                <h2 id="ram-val">0%</h2>
+            </div>
+            <div class="card stat-card">
+                <p class="label">Disk I/O</p>
+                <h2 id="io-val">0 KB/s</h2>
+            </div>
+            <div class="card stat-card">
+                <p class="label">Open Alerts</p>
+                <h2 id="alert-count" class="text-danger">0</h2>
+            </div>
+        </section>
+
+        <!-- Live Charts -->
+        <section class="charts-grid">
+            <div class="card chart-card">
+                <h3>CPU & RAM Utilization (%)</h3>
+                <div class="chart-wrapper">
+                    <canvas id="sysChart"></canvas>
+                </div>
+            </div>
+            <div class="card chart-card">
+                <h3>Disk I/O Activity (KB/s)</h3>
+                <div class="chart-wrapper">
+                    <canvas id="ioChart"></canvas>
+                </div>
+            </div>
+        </section>
+
+        <!-- Alerts Feed -->
+        <section class="card table-card">
+            <div class="card-header">
+                <h3>Live Threat Alerts</h3>
+                <span class="subtext">Auto-refreshing every 3s</span>
+            </div>
+            <div class="table-responsive">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Time</th>
+                            <th>Rule</th>
+                            <th>Severity</th>
+                            <th>PID</th>
+                            <th>Message</th>
+                            <th>Status</th>
+                            <th>Response Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody id="alerts-body"></tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- Process Table & Action Log -->
+        <section class="bottom-grid">
+            <div class="card table-card">
+                <div class="card-header">
+                    <h3>Active Processes (Top 15 by CPU)</h3>
+                </div>
+                <div class="table-responsive">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>PID</th>
+                                <th>Name</th>
+                                <th>CPU %</th>
+                                <th>RAM %</th>
+                                <th>Status</th>
+                                <th>Actions</th>
+                            </tr>
+                        </thead>
+                        <tbody id="processes-body"></tbody>
+                    </table>
+                </div>
+            </div>
+
+            <div class="card table-card">
+                <div class="card-header">
+                    <h3>Recent Actions Log</h3>
+                </div>
+                <ul id="action-log" class="log-list">
+                    <li class="empty-log">No manual actions taken yet.</li>
+                </ul>
+            </div>
+        </section>
+    </main>
+
+    <script src="{{ url_for('static', filename='dashboard.js') }}"></script>
+</body>
+</html>
