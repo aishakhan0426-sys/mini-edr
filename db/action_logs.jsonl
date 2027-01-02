@@ -1,0 +1,17 @@
+{"timestamp": "2027-01-02 17:30:26", "pid": 3104, "name": "unknown", "action": "SUSPEND", "mode": "MANUAL", "result": "SIMULATED", "reason": "Dry-Run: simulated SUSPEND on unknown (PID 3104)"}
+{"timestamp": "2027-01-02 17:30:33", "pid": 4820, "name": "svchost.exe", "action": "SUSPEND", "mode": "MANUAL", "result": "BLOCKED", "reason": "Protected by OS"}
+{"timestamp": "2027-01-02 17:30:37", "pid": 4820, "name": "svchost.exe", "action": "KILL", "mode": "MANUAL", "result": "BLOCKED", "reason": "Protected by OS"}
+{"timestamp": "2027-01-02 17:30:41", "pid": 3104, "name": "unknown", "action": "KILL", "mode": "MANUAL", "result": "SIMULATED", "reason": "Dry-Run: simulated KILL on unknown (PID 3104)"}
+{"timestamp": "2027-01-02 17:30:53", "pid": 1952, "name": "unknown", "action": "KILL", "mode": "MANUAL", "result": "SIMULATED", "reason": "Dry-Run: simulated KILL on unknown (PID 1952)"}
+{"timestamp": "2027-01-02 17:31:11", "pid": 25980, "name": "chrome.exe", "action": "KILL", "mode": "MANUAL", "result": "SIMULATED", "reason": "Dry-Run: simulated KILL on chrome.exe (PID 25980)"}
+{"timestamp": "2027-01-02 17:37:31", "pid": 32660, "name": "PaintStudio.View.exe", "action": "KILL", "mode": "MANUAL", "result": "SIMULATED", "reason": "Dry-Run: simulated KILL on PaintStudio.View.exe (PID 32660)"}
+{"timestamp": "2027-01-02 17:39:15", "pid": 29948, "name": "Code.exe", "action": "KILL", "mode": "MANUAL", "result": "SIMULATED", "reason": "Dry-Run: simulated KILL on Code.exe (PID 29948)"}
+{"timestamp": "2027-01-02 17:39:25", "pid": 29948, "name": "Code.exe", "action": "KILL", "mode": "MANUAL", "result": "SIMULATED", "reason": "Dry-Run: simulated KILL on Code.exe (PID 29948)"}
+{"timestamp": "2027-01-02 17:39:33", "pid": 28164, "name": "CalculatorApp.exe", "action": "KILL", "mode": "MANUAL", "result": "SIMULATED", "reason": "Dry-Run: simulated KILL on CalculatorApp.exe (PID 28164)"}
+{"timestamp": "2027-01-02 17:41:18", "pid": 28164, "name": "CalculatorApp.exe", "action": "KILL", "mode": "MANUAL", "result": "SIMULATED", "reason": "Dry-Run: simulated KILL on CalculatorApp.exe (PID 28164)"}
+{"timestamp": "2027-01-02 17:41:44", "pid": 28164, "name": "CalculatorApp.exe", "action": "KILL", "mode": "MANUAL", "result": "SUCCESS", "reason": "Killed CalculatorApp.exe (PID 28164)"}
+{"timestamp": "2027-01-02 17:42:08", "pid": 32660, "name": "PaintStudio.View.exe", "action": "KILL", "mode": "MANUAL", "result": "SUCCESS", "reason": "Killed PaintStudio.View.exe (PID 32660)"}
+{"timestamp": "2027-01-02 17:43:45", "pid": 4820, "name": "svchost.exe", "action": "KILL", "mode": "MANUAL", "result": "BLOCKED", "reason": "Protected by OS"}
+{"timestamp": "2027-01-02 17:43:48", "pid": 3104, "name": "unknown", "action": "KILL", "mode": "MANUAL", "result": "SKIPPED", "reason": "Ended before action"}
+{"timestamp": "2027-01-02 17:48:27", "pid": 26800, "name": "python3.13.exe", "action": "ALERT_ONLY", "mode": "MANUAL", "result": "PENDING", "reason": "Manual mode: awaiting operator action"}
+{"timestamp": "2027-01-02 17:48:39", "pid": 26800, "name": "python3.13.exe", "action": "SUSPEND", "mode": "MANUAL", "result": "SIMULATED", "reason": "Dry-Run: simulated SUSPEND on python3.13.exe (PID 26800)"}

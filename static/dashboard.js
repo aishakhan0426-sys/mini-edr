@@ -74,9 +74,11 @@ async function fetchMode() {
         const res = await fetch("/api/mode");
         const data = await res.json();
         document.getElementById("mode-select").value = data.mode;
-        document.getElementById("auto-action-select").value = data.auto_action;
+        document.getElementById("auto-action-select").value = data.action_preset;
+        document.getElementById("dry-run-toggle").checked = data.dry_run;
         document.getElementById("current-mode-badge").textContent = data.mode.toUpperCase();
-        document.getElementById("current-auto-action").textContent = `(Auto Action: ${data.auto_action.toUpperCase()})`;
+        document.getElementById("current-auto-action").textContent = `(Preset: ${data.action_preset.toUpperCase()})`;
+        document.getElementById("dry-run-badge").textContent = data.dry_run ? "DRY-RUN ON" : "LIVE MODE";
     } catch (err) {
         console.error("Mode fetch error:", err);
     }
@@ -84,15 +86,16 @@ async function fetchMode() {
 
 async function updateResponseMode() {
     const mode = document.getElementById("mode-select").value;
-    const autoAction = document.getElementById("auto-action-select").value;
+    const action_preset = document.getElementById("auto-action-select").value;
+    const dry_run = document.getElementById("dry-run-toggle").checked;
     try {
         const res = await fetch("/api/mode", {
             method: "POST",
             headers: { "Content-Type": "application/json" },
-            body: JSON.stringify({ mode, auto_action: autoAction })
+            body: JSON.stringify({ mode, action_preset, dry_run })
         });
         const data = await res.json();
-        showToast(`Response mode set to ${data.mode.toUpperCase()} (${data.auto_action.toUpperCase()})`);
+        showToast(`Mode: ${data.mode.toUpperCase()} | Preset: ${data.action_preset.toUpperCase()} | Dry-Run: ${data.dry_run ? "ON" : "OFF"}`);
         fetchMode();
     } catch (err) {
         showToast("Failed to update response mode");
@@ -139,6 +142,11 @@ async function fetchAlerts() {
         document.getElementById("alert-count").textContent = openCount;
 
         const tbody = document.getElementById("alerts-body");
+        if (!alerts.length) {
+            tbody.innerHTML = `<tr><td colspan="7" class="subtext">No threats detected yet — background scanner is active.</td></tr>`;
+            return;
+        }
+
         tbody.innerHTML = alerts.map(alert => `
             <tr>
                 <td>${alert.timestamp}</td>
@@ -172,14 +180,18 @@ async function fetchProcesses() {
         tbody.innerHTML = procs.map(p => `
             <tr>
                 <td>${p.pid}</td>
-                <td>${p.name}</td>
+                <td>
+                    ${p.name}
+                    ${p.protected ? `<span class="badge badge-medium">Protected / System</span>` : ""}
+                    ${p.flagged ? `<span class="badge badge-${(p.flag_severity || "high").toLowerCase()}">${p.flag_rule}</span>` : ""}
+                </td>
                 <td>${p.cpu}%</td>
                 <td>${p.memory}%</td>
                 <td>${p.status}</td>
                 <td>
                     <div class="btn-group">
-                        <button class="btn btn-suspend" onclick="controlProcess(${p.pid}, 'suspend')">Suspend</button>
-                        <button class="btn btn-kill" onclick="controlProcess(${p.pid}, 'kill')">Kill</button>
+                        <button class="btn btn-suspend" ${p.protected ? "disabled title='Protected by OS'" : ""} onclick="controlProcess(${p.pid}, 'suspend')">Suspend</button>
+                        <button class="btn btn-kill" ${p.protected ? "disabled title='Protected by OS'" : ""} onclick="controlProcess(${p.pid}, 'kill')">Kill</button>
                     </div>
                 </td>
             </tr>
@@ -195,15 +207,38 @@ async function fetchActions() {
         const logs = await res.json();
 
         const ul = document.getElementById("action-log");
-        if (logs.length === 0) return;
+        if (!logs.length) {
+            ul.innerHTML = `<li class="empty-log">No action attempts recorded yet.</li>`;
+            return;
+        }
 
         ul.innerHTML = logs.map(l => `
             <li>
-                <strong>[${l.timestamp}]</strong> ${l.action} on PID <strong>${l.pid}</strong> (${l.mode})
+                <strong>[${l.timestamp}]</strong> ${l.action} on <strong>${l.name}</strong> (PID ${l.pid})
+                — ${l.mode} | <strong>${l.result}</strong>: ${l.reason}
             </li>
         `).join("");
     } catch (err) {
         console.error("Action log error:", err);
+    }
+}
+
+async function exportIncidentSnapshot() {
+    try {
+        const res = await fetch("/api/export-snapshot", { method: "POST" });
+        if (!res.ok) throw new Error("Export failed");
+        const blob = await res.blob();
+        const url = window.URL.createObjectURL(blob);
+        const a = document.createElement("a");
+        a.href = url;
+        a.download = `incident_snapshot_${Date.now()}.json`;
+        document.body.appendChild(a);
+        a.click();
+        a.remove();
+        window.URL.revokeObjectURL(url);
+        showToast("Incident snapshot exported (saved to db/snapshots/)");
+    } catch (err) {
+        showToast("Failed to export incident snapshot");
     }
 }
 
@@ -226,6 +261,8 @@ fetchMode();
 fetchMetrics();
 fetchAlerts();
 fetchProcesses();
+fetchActions();
 setInterval(fetchMetrics, 2000);
 setInterval(fetchAlerts, 3000);
 setInterval(fetchProcesses, 4000);
+setInterval(fetchActions, 4000);

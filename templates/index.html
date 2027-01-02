@@ -24,17 +24,24 @@
             <div class="mode-info">
                 <strong>Response Mode:</strong>
                 <span id="current-mode-badge" class="badge badge-low">MANUAL</span>
-                <span id="current-auto-action" class="subtext">(Auto Action: SUSPEND)</span>
+                <span id="current-auto-action" class="subtext">(Preset: ALERT_ONLY)</span>
+                <span id="dry-run-badge" class="badge badge-high">DRY-RUN ON</span>
             </div>
             <div class="mode-controls">
+                <button class="btn btn-suspend" onclick="exportIncidentSnapshot()">Export Incident Snapshot</button>
                 <select id="mode-select">
                     <option value="manual">Manual Mode</option>
                     <option value="auto">Auto Mode (CRITICAL)</option>
                 </select>
                 <select id="auto-action-select">
-                    <option value="suspend">Auto: Suspend</option>
-                    <option value="kill">Auto: Kill</option>
+                    <option value="alert_only">Preset: Alert Only</option>
+                    <option value="suspend">Preset: Suspend</option>
+                    <option value="kill">Preset: Kill</option>
                 </select>
+                <label class="subtext" style="display:flex;align-items:center;gap:6px;cursor:pointer;">
+                    <input type="checkbox" id="dry-run-toggle" checked>
+                    Dry-Run
+                </label>
                 <button class="btn btn-resume" onclick="updateResponseMode()">Apply Mode</button>
             </div>
         </section>

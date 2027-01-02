@@ -12,7 +12,8 @@ def collect_processes() -> list[dict[str, Any]]:
     for proc in psutil.process_iter(attrs=attrs, ad_value=None):
         info = proc.info
         pid = info.get("pid")
-        if pid is None:
+        # Skip Windows System Idle Process (0) and System (4)
+        if pid is None or pid in (0, 4):
             continue
 
         try:

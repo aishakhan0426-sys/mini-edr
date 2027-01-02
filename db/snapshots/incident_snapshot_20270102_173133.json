@@ -1,0 +1,2407 @@
+{
+  "generated_at": "2027-01-02T17:31:31.695508",
+  "response_config": {
+    "mode": "manual",
+    "action_preset": "alert_only",
+    "dry_run": true,
+    "allowlist": [
+      "chrome.exe",
+      "code.exe",
+      "python.exe",
+      "python3.13.exe",
+      "python3.exe"
+    ]
+  },
+  "top_processes": [
+    {
+      "pid": 19904,
+      "name": "python3.13.exe",
+      "exe": "C:\\Program Files\\WindowsApps\\PythonSoftwareFoundation.Python.3.13_3.13.3824.0_x64__qbz5n2kfra8p0\\python3.13.exe",
+      "cpu": 100.8,
+      "memory": 0.7,
+      "status": "running"
+    },
+    {
+      "pid": 17700,
+      "name": "Taskmgr.exe",
+      "exe": "C:\\Windows\\System32\\Taskmgr.exe",
+      "cpu": 10.4,
+      "memory": 1.2,
+      "status": "running"
+    },
+    {
+      "pid": 22824,
+      "name": "msedgewebview2.exe",
+      "exe": "C:\\Program Files (x86)\\Microsoft\\EdgeWebView\\Application\\159.0.4402.78\\msedgewebview2.exe",
+      "cpu": 9.7,
+      "memory": 0.8,
+      "status": "running"
+    },
+    {
+      "pid": 12444,
+      "name": "msedgewebview2.exe",
+      "exe": "C:\\Program Files (x86)\\Microsoft\\EdgeWebView\\Application\\159.0.4402.78\\msedgewebview2.exe",
+      "cpu": 8.5,
+      "memory": 0.9,
+      "status": "running"
+    },
+    {
+      "pid": 25068,
+      "name": "Code.exe",
+      "exe": "C:\\Users\\aisha\\AppData\\Local\\Programs\\Microsoft VS Code\\Code.exe",
+      "cpu": 6.5,
+      "memory": 3.0,
+      "status": "running"
+    },
+    {
+      "pid": 1556,
+      "name": "chrome.exe",
+      "exe": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
+      "cpu": 4.7,
+      "memory": 0.4,
+      "status": "running"
+    },
+    {
+      "pid": 29948,
+      "name": "Code.exe",
+      "exe": "C:\\Users\\aisha\\AppData\\Local\\Programs\\Microsoft VS Code\\Code.exe",
+      "cpu": 3.7,
+      "memory": 1.0,
+      "status": "running"
+    },
+    {
+      "pid": 29868,
+      "name": "dwm.exe",
+      "exe": "C:\\Windows\\System32\\dwm.exe",
+      "cpu": 3.0,
+      "memory": 0.8,
+      "status": "running"
+    },
+    {
+      "pid": 6464,
+      "name": "chrome.exe",
+      "exe": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
+      "cpu": 2.9,
+      "memory": 2.3,
+      "status": "running"
+    },
+    {
+      "pid": 25980,
+      "name": "chrome.exe",
+      "exe": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
+      "cpu": 2.4,
+      "memory": 0.5,
+      "status": "running"
+    },
+    {
+      "pid": 3788,
+      "name": "chrome.exe",
+      "exe": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
+      "cpu": 2.2,
+      "memory": 4.5,
+      "status": "running"
+    },
+    {
+      "pid": 31424,
+      "name": "msedgewebview2.exe",
+      "exe": "C:\\Program Files (x86)\\Microsoft\\EdgeWebView\\Application\\159.0.4402.78\\msedgewebview2.exe",
+      "cpu": 2.2,
+      "memory": 0.8,
+      "status": "running"
+    },
+    {
+      "pid": 21148,
+      "name": "Superhuman.WebUI.exe",
+      "exe": "C:\\Users\\aisha\\AppData\\Local\\Grammarly\\DesktopIntegrations\\Superhuman.WebUI.exe",
+      "cpu": 1.8,
+      "memory": 0.3,
+      "status": "running"
+    },
+    {
+      "pid": 15172,
+      "name": "audiodg.exe",
+      "exe": "C:\\Windows\\System32\\audiodg.exe",
+      "cpu": 1.7,
+      "memory": 0.1,
+      "status": "running"
+    },
+    {
+      "pid": 1484,
+      "name": "svchost.exe",
+      "exe": "C:\\Windows\\System32\\svchost.exe",
+      "cpu": 1.6,
+      "memory": 0.2,
+      "status": "running"
+    }
+  ],
+  "network_connections": [
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 0,
+      "process_name": "System Idle Process",
+      "local_ip": "127.0.0.1",
+      "local_port": 59303,
+      "remote_ip": "127.0.0.1",
+      "remote_port": 5000,
+      "status": "TIME_WAIT"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 0,
+      "process_name": "System Idle Process",
+      "local_ip": "127.0.0.1",
+      "local_port": 54265,
+      "remote_ip": "127.0.0.1",
+      "remote_port": 5000,
+      "status": "TIME_WAIT"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 0,
+      "process_name": "System Idle Process",
+      "local_ip": "127.0.0.1",
+      "local_port": 53068,
+      "remote_ip": "127.0.0.1",
+      "remote_port": 5000,
+      "status": "TIME_WAIT"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 0,
+      "process_name": "System Idle Process",
+      "local_ip": "127.0.0.1",
+      "local_port": 50392,
+      "remote_ip": "127.0.0.1",
+      "remote_port": 5000,
+      "status": "TIME_WAIT"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 0,
+      "process_name": "System Idle Process",
+      "local_ip": "127.0.0.1",
+      "local_port": 59792,
+      "remote_ip": "127.0.0.1",
+      "remote_port": 5000,
+      "status": "TIME_WAIT"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 0,
+      "process_name": "System Idle Process",
+      "local_ip": "127.0.0.1",
+      "local_port": 53132,
+      "remote_ip": "127.0.0.1",
+      "remote_port": 5000,
+      "status": "TIME_WAIT"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 0,
+      "process_name": "System Idle Process",
+      "local_ip": "127.0.0.1",
+      "local_port": 57633,
+      "remote_ip": "127.0.0.1",
+      "remote_port": 5000,
+      "status": "TIME_WAIT"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 5196,
+      "process_name": "Code.exe",
+      "local_ip": "192.168.18.29",
+      "local_port": 62843,
+      "remote_ip": "4.150.223.115",
+      "remote_port": 443,
+      "status": "ESTABLISHED"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 0,
+      "process_name": "System Idle Process",
+      "local_ip": "127.0.0.1",
+      "local_port": 63914,
+      "remote_ip": "127.0.0.1",
+      "remote_port": 5000,
+      "status": "TIME_WAIT"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 0,
+      "process_name": "System Idle Process",
+      "local_ip": "127.0.0.1",
+      "local_port": 57116,
+      "remote_ip": "127.0.0.1",
+      "remote_port": 5000,
+      "status": "TIME_WAIT"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 0,
+      "process_name": "System Idle Process",
+      "local_ip": "127.0.0.1",
+      "local_port": 53829,
+      "remote_ip": "127.0.0.1",
+      "remote_port": 5000,
+      "status": "TIME_WAIT"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 0,
+      "process_name": "System Idle Process",
+      "local_ip": "127.0.0.1",
+      "local_port": 49473,
+      "remote_ip": "127.0.0.1",
+      "remote_port": 5000,
+      "status": "TIME_WAIT"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 0,
+      "process_name": "System Idle Process",
+      "local_ip": "2400:adc1:188:6b00:3831:9ad6:f2dd:1c40",
+      "local_port": 63965,
+      "remote_ip": "2803:f800:53::3",
+      "remote_port": 443,
+      "status": "TIME_WAIT"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 0,
+      "process_name": "System Idle Process",
+      "local_ip": "127.0.0.1",
+      "local_port": 64061,
+      "remote_ip": "127.0.0.1",
+      "remote_port": 5000,
+      "status": "TIME_WAIT"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 0,
+      "process_name": "System Idle Process",
+      "local_ip": "127.0.0.1",
+      "local_port": 64141,
+      "remote_ip": "127.0.0.1",
+      "remote_port": 5000,
+      "status": "TIME_WAIT"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 0,
+      "process_name": "System Idle Process",
+      "local_ip": "127.0.0.1",
+      "local_port": 62572,
+      "remote_ip": "127.0.0.1",
+      "remote_port": 5000,
+      "status": "TIME_WAIT"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 0,
+      "process_name": "System Idle Process",
+      "local_ip": "127.0.0.1",
+      "local_port": 54483,
+      "remote_ip": "127.0.0.1",
+      "remote_port": 5000,
+      "status": "TIME_WAIT"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 0,
+      "process_name": "System Idle Process",
+      "local_ip": "2400:adc1:188:6b00:3831:9ad6:f2dd:1c40",
+      "local_port": 56961,
+      "remote_ip": "2a04:4e42:54::684",
+      "remote_port": 80,
+      "status": "TIME_WAIT"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 0,
+      "process_name": "System Idle Process",
+      "local_ip": "127.0.0.1",
+      "local_port": 51079,
+      "remote_ip": "127.0.0.1",
+      "remote_port": 5000,
+      "status": "TIME_WAIT"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 23856,
+      "process_name": "OneDrive.exe",
+      "local_ip": "192.168.18.29",
+      "local_port": 53776,
+      "remote_ip": "4.213.25.240",
+      "remote_port": 443,
+      "status": "ESTABLISHED"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 0,
+      "process_name": "System Idle Process",
+      "local_ip": "127.0.0.1",
+      "local_port": 56074,
+      "remote_ip": "127.0.0.1",
+      "remote_port": 5000,
+      "status": "TIME_WAIT"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 0,
+      "process_name": "System Idle Process",
+      "local_ip": "2400:adc1:188:6b00:3831:9ad6:f2dd:1c40",
+      "local_port": 56114,
+      "remote_ip": "2620:1ec:50::17",
+      "remote_port": 443,
+      "status": "TIME_WAIT"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 0,
+      "process_name": "System Idle Process",
+      "local_ip": "127.0.0.1",
+      "local_port": 64868,
+      "remote_ip": "127.0.0.1",
+      "remote_port": 5000,
+      "status": "TIME_WAIT"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 0,
+      "process_name": "System Idle Process",
+      "local_ip": "127.0.0.1",
+      "local_port": 60585,
+      "remote_ip": "127.0.0.1",
+      "remote_port": 5000,
+      "status": "TIME_WAIT"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 3332,
+      "process_name": "chrome.exe",
+      "local_ip": "2400:adc1:188:6b00:3831:9ad6:f2dd:1c40",
+      "local_port": 55428,
+      "remote_ip": "2803:f800:53::3",
+      "remote_port": 443,
+      "status": "ESTABLISHED"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 0,
+      "process_name": "System Idle Process",
+      "local_ip": "127.0.0.1",
+      "local_port": 50728,
+      "remote_ip": "127.0.0.1",
+      "remote_port": 5000,
+      "status": "TIME_WAIT"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 0,
+      "process_name": "System Idle Process",
+      "local_ip": "127.0.0.1",
+      "local_port": 55677,
+      "remote_ip": "127.0.0.1",
+      "remote_port": 5000,
+      "status": "TIME_WAIT"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 14248,
+      "process_name": "msedgewebview2.exe",
+      "local_ip": "2400:adc1:188:6b00:3831:9ad6:f2dd:1c40",
+      "local_port": 57342,
+      "remote_ip": "2a06:98c1:52::3",
+      "remote_port": 443,
+      "status": "ESTABLISHED"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 0,
+      "process_name": "System Idle Process",
+      "local_ip": "127.0.0.1",
+      "local_port": 51371,
+      "remote_ip": "127.0.0.1",
+      "remote_port": 5000,
+      "status": "TIME_WAIT"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 0,
+      "process_name": "System Idle Process",
+      "local_ip": "127.0.0.1",
+      "local_port": 51720,
+      "remote_ip": "127.0.0.1",
+      "remote_port": 5000,
+      "status": "TIME_WAIT"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 0,
+      "process_name": "System Idle Process",
+      "local_ip": "127.0.0.1",
+      "local_port": 58759,
+      "remote_ip": "127.0.0.1",
+      "remote_port": 5000,
+      "status": "TIME_WAIT"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 19904,
+      "process_name": "python3.13.exe",
+      "local_ip": "127.0.0.1",
+      "local_port": 5000,
+      "remote_ip": "127.0.0.1",
+      "remote_port": 52760,
+      "status": "ESTABLISHED"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 0,
+      "process_name": "System Idle Process",
+      "local_ip": "127.0.0.1",
+      "local_port": 62941,
+      "remote_ip": "127.0.0.1",
+      "remote_port": 5000,
+      "status": "TIME_WAIT"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 0,
+      "process_name": "System Idle Process",
+      "local_ip": "127.0.0.1",
+      "local_port": 56377,
+      "remote_ip": "127.0.0.1",
+      "remote_port": 5000,
+      "status": "TIME_WAIT"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 0,
+      "process_name": "System Idle Process",
+      "local_ip": "127.0.0.1",
+      "local_port": 50759,
+      "remote_ip": "127.0.0.1",
+      "remote_port": 5000,
+      "status": "TIME_WAIT"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 0,
+      "process_name": "System Idle Process",
+      "local_ip": "127.0.0.1",
+      "local_port": 55841,
+      "remote_ip": "127.0.0.1",
+      "remote_port": 5000,
+      "status": "TIME_WAIT"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 21148,
+      "process_name": "Superhuman.WebUI.exe",
+      "local_ip": "127.0.0.1",
+      "local_port": 62462,
+      "remote_ip": "127.0.0.1",
+      "remote_port": 54431,
+      "status": "ESTABLISHED"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 7688,
+      "process_name": "msedgewebview2.exe",
+      "local_ip": "2400:adc1:188:6b00:3831:9ad6:f2dd:1c40",
+      "local_port": 49777,
+      "remote_ip": "2603:1046:c01:904::2",
+      "remote_port": 443,
+      "status": "ESTABLISHED"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 0,
+      "process_name": "System Idle Process",
+      "local_ip": "127.0.0.1",
+      "local_port": 50128,
+      "remote_ip": "127.0.0.1",
+      "remote_port": 5000,
+      "status": "TIME_WAIT"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 0,
+      "process_name": "System Idle Process",
+      "local_ip": "127.0.0.1",
+      "local_port": 52788,
+      "remote_ip": "127.0.0.1",
+      "remote_port": 5000,
+      "status": "TIME_WAIT"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 0,
+      "process_name": "System Idle Process",
+      "local_ip": "127.0.0.1",
+      "local_port": 62466,
+      "remote_ip": "127.0.0.1",
+      "remote_port": 5000,
+      "status": "TIME_WAIT"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 0,
+      "process_name": "System Idle Process",
+      "local_ip": "127.0.0.1",
+      "local_port": 49676,
+      "remote_ip": "127.0.0.1",
+      "remote_port": 5000,
+      "status": "TIME_WAIT"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 0,
+      "process_name": "System Idle Process",
+      "local_ip": "127.0.0.1",
+      "local_port": 54485,
+      "remote_ip": "127.0.0.1",
+      "remote_port": 5000,
+      "status": "TIME_WAIT"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 0,
+      "process_name": "System Idle Process",
+      "local_ip": "127.0.0.1",
+      "local_port": 52173,
+      "remote_ip": "127.0.0.1",
+      "remote_port": 5000,
+      "status": "TIME_WAIT"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 0,
+      "process_name": "System Idle Process",
+      "local_ip": "127.0.0.1",
+      "local_port": 56028,
+      "remote_ip": "127.0.0.1",
+      "remote_port": 5000,
+      "status": "TIME_WAIT"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 0,
+      "process_name": "System Idle Process",
+      "local_ip": "127.0.0.1",
+      "local_port": 51728,
+      "remote_ip": "127.0.0.1",
+      "remote_port": 5000,
+      "status": "TIME_WAIT"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 0,
+      "process_name": "System Idle Process",
+      "local_ip": "127.0.0.1",
+      "local_port": 49798,
+      "remote_ip": "127.0.0.1",
+      "remote_port": 5000,
+      "status": "TIME_WAIT"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 0,
+      "process_name": "System Idle Process",
+      "local_ip": "127.0.0.1",
+      "local_port": 59422,
+      "remote_ip": "127.0.0.1",
+      "remote_port": 5000,
+      "status": "TIME_WAIT"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 0,
+      "process_name": "System Idle Process",
+      "local_ip": "127.0.0.1",
+      "local_port": 58511,
+      "remote_ip": "127.0.0.1",
+      "remote_port": 5000,
+      "status": "TIME_WAIT"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 0,
+      "process_name": "System Idle Process",
+      "local_ip": "127.0.0.1",
+      "local_port": 50516,
+      "remote_ip": "127.0.0.1",
+      "remote_port": 5000,
+      "status": "TIME_WAIT"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 21148,
+      "process_name": "Superhuman.WebUI.exe",
+      "local_ip": "192.168.18.29",
+      "local_port": 52852,
+      "remote_ip": "184.72.167.114",
+      "remote_port": 443,
+      "status": "ESTABLISHED"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 0,
+      "process_name": "System Idle Process",
+      "local_ip": "127.0.0.1",
+      "local_port": 59392,
+      "remote_ip": "127.0.0.1",
+      "remote_port": 5000,
+      "status": "TIME_WAIT"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 0,
+      "process_name": "System Idle Process",
+      "local_ip": "127.0.0.1",
+      "local_port": 65249,
+      "remote_ip": "127.0.0.1",
+      "remote_port": 5000,
+      "status": "TIME_WAIT"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 0,
+      "process_name": "System Idle Process",
+      "local_ip": "127.0.0.1",
+      "local_port": 56191,
+      "remote_ip": "127.0.0.1",
+      "remote_port": 5000,
+      "status": "TIME_WAIT"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 0,
+      "process_name": "System Idle Process",
+      "local_ip": "127.0.0.1",
+      "local_port": 61684,
+      "remote_ip": "127.0.0.1",
+      "remote_port": 5000,
+      "status": "TIME_WAIT"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 0,
+      "process_name": "System Idle Process",
+      "local_ip": "127.0.0.1",
+      "local_port": 63452,
+      "remote_ip": "127.0.0.1",
+      "remote_port": 5000,
+      "status": "TIME_WAIT"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 0,
+      "process_name": "System Idle Process",
+      "local_ip": "2400:adc1:188:6b00:3831:9ad6:f2dd:1c40",
+      "local_port": 64926,
+      "remote_ip": "2606:4700::6810:b370",
+      "remote_port": 443,
+      "status": "TIME_WAIT"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 0,
+      "process_name": "System Idle Process",
+      "local_ip": "127.0.0.1",
+      "local_port": 52710,
+      "remote_ip": "127.0.0.1",
+      "remote_port": 5000,
+      "status": "TIME_WAIT"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 0,
+      "process_name": "System Idle Process",
+      "local_ip": "127.0.0.1",
+      "local_port": 54034,
+      "remote_ip": "127.0.0.1",
+      "remote_port": 5000,
+      "status": "TIME_WAIT"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 0,
+      "process_name": "System Idle Process",
+      "local_ip": "127.0.0.1",
+      "local_port": 56789,
+      "remote_ip": "127.0.0.1",
+      "remote_port": 5000,
+      "status": "TIME_WAIT"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 0,
+      "process_name": "System Idle Process",
+      "local_ip": "127.0.0.1",
+      "local_port": 55655,
+      "remote_ip": "127.0.0.1",
+      "remote_port": 5000,
+      "status": "TIME_WAIT"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 23068,
+      "process_name": "msedgewebview2.exe",
+      "local_ip": "192.168.18.29",
+      "local_port": 61985,
+      "remote_ip": "52.6.207.109",
+      "remote_port": 443,
+      "status": "ESTABLISHED"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 0,
+      "process_name": "System Idle Process",
+      "local_ip": "127.0.0.1",
+      "local_port": 58670,
+      "remote_ip": "127.0.0.1",
+      "remote_port": 5000,
+      "status": "TIME_WAIT"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 31424,
+      "process_name": "msedgewebview2.exe",
+      "local_ip": "2400:adc1:188:6b00:3831:9ad6:f2dd:1c40",
+      "local_port": 59776,
+      "remote_ip": "2603:1046:c01:8ee::2",
+      "remote_port": 443,
+      "status": "ESTABLISHED"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 0,
+      "process_name": "System Idle Process",
+      "local_ip": "127.0.0.1",
+      "local_port": 54827,
+      "remote_ip": "127.0.0.1",
+      "remote_port": 5000,
+      "status": "TIME_WAIT"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 0,
+      "process_name": "System Idle Process",
+      "local_ip": "127.0.0.1",
+      "local_port": 64279,
+      "remote_ip": "127.0.0.1",
+      "remote_port": 5000,
+      "status": "TIME_WAIT"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 0,
+      "process_name": "System Idle Process",
+      "local_ip": "2400:adc1:188:6b00:3831:9ad6:f2dd:1c40",
+      "local_port": 61955,
+      "remote_ip": "2a04:4e42:54::684",
+      "remote_port": 80,
+      "status": "TIME_WAIT"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 0,
+      "process_name": "System Idle Process",
+      "local_ip": "127.0.0.1",
+      "local_port": 59413,
+      "remote_ip": "127.0.0.1",
+      "remote_port": 5000,
+      "status": "TIME_WAIT"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 0,
+      "process_name": "System Idle Process",
+      "local_ip": "127.0.0.1",
+      "local_port": 59530,
+      "remote_ip": "127.0.0.1",
+      "remote_port": 5000,
+      "status": "TIME_WAIT"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 0,
+      "process_name": "System Idle Process",
+      "local_ip": "127.0.0.1",
+      "local_port": 61996,
+      "remote_ip": "127.0.0.1",
+      "remote_port": 5000,
+      "status": "TIME_WAIT"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 0,
+      "process_name": "System Idle Process",
+      "local_ip": "127.0.0.1",
+      "local_port": 55334,
+      "remote_ip": "127.0.0.1",
+      "remote_port": 5000,
+      "status": "TIME_WAIT"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 3332,
+      "process_name": "chrome.exe",
+      "local_ip": "192.168.18.29",
+      "local_port": 61080,
+      "remote_ip": "142.251.157.2",
+      "remote_port": 443,
+      "status": "ESTABLISHED"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 0,
+      "process_name": "System Idle Process",
+      "local_ip": "127.0.0.1",
+      "local_port": 51843,
+      "remote_ip": "127.0.0.1",
+      "remote_port": 5000,
+      "status": "TIME_WAIT"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 3404,
+      "process_name": "chrome.exe",
+      "local_ip": "2400:adc1:188:6b00:3831:9ad6:f2dd:1c40",
+      "local_port": 60216,
+      "remote_ip": "2a00:1450:400c:c0a::bc",
+      "remote_port": 5228,
+      "status": "ESTABLISHED"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 0,
+      "process_name": "System Idle Process",
+      "local_ip": "127.0.0.1",
+      "local_port": 58491,
+      "remote_ip": "127.0.0.1",
+      "remote_port": 5000,
+      "status": "TIME_WAIT"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 14248,
+      "process_name": "msedgewebview2.exe",
+      "local_ip": "127.0.0.1",
+      "local_port": 52760,
+      "remote_ip": "127.0.0.1",
+      "remote_port": 5000,
+      "status": "ESTABLISHED"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 0,
+      "process_name": "System Idle Process",
+      "local_ip": "127.0.0.1",
+      "local_port": 62546,
+      "remote_ip": "127.0.0.1",
+      "remote_port": 5000,
+      "status": "TIME_WAIT"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 0,
+      "process_name": "System Idle Process",
+      "local_ip": "127.0.0.1",
+      "local_port": 61872,
+      "remote_ip": "127.0.0.1",
+      "remote_port": 5000,
+      "status": "TIME_WAIT"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 0,
+      "process_name": "System Idle Process",
+      "local_ip": "127.0.0.1",
+      "local_port": 56994,
+      "remote_ip": "127.0.0.1",
+      "remote_port": 5000,
+      "status": "TIME_WAIT"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 0,
+      "process_name": "System Idle Process",
+      "local_ip": "127.0.0.1",
+      "local_port": 51684,
+      "remote_ip": "127.0.0.1",
+      "remote_port": 5000,
+      "status": "TIME_WAIT"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 3404,
+      "process_name": "chrome.exe",
+      "local_ip": "2400:adc1:188:6b00:3831:9ad6:f2dd:1c40",
+      "local_port": 60023,
+      "remote_ip": "2001:4860:4860::8844",
+      "remote_port": 443,
+      "status": "ESTABLISHED"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 14248,
+      "process_name": "msedgewebview2.exe",
+      "local_ip": "127.0.0.1",
+      "local_port": 58956,
+      "remote_ip": "127.0.0.1",
+      "remote_port": 5000,
+      "status": "ESTABLISHED"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 0,
+      "process_name": "System Idle Process",
+      "local_ip": "127.0.0.1",
+      "local_port": 61863,
+      "remote_ip": "127.0.0.1",
+      "remote_port": 5000,
+      "status": "TIME_WAIT"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 0,
+      "process_name": "System Idle Process",
+      "local_ip": "127.0.0.1",
+      "local_port": 56900,
+      "remote_ip": "127.0.0.1",
+      "remote_port": 5000,
+      "status": "TIME_WAIT"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 14248,
+      "process_name": "msedgewebview2.exe",
+      "local_ip": "2400:adc1:188:6b00:3831:9ad6:f2dd:1c40",
+      "local_port": 60198,
+      "remote_ip": "2620:1ec:33::11",
+      "remote_port": 443,
+      "status": "ESTABLISHED"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 0,
+      "process_name": "System Idle Process",
+      "local_ip": "127.0.0.1",
+      "local_port": 57990,
+      "remote_ip": "127.0.0.1",
+      "remote_port": 5000,
+      "status": "TIME_WAIT"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 0,
+      "process_name": "System Idle Process",
+      "local_ip": "127.0.0.1",
+      "local_port": 53281,
+      "remote_ip": "127.0.0.1",
+      "remote_port": 5000,
+      "status": "TIME_WAIT"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 26408,
+      "process_name": "Grammarly.Desktop.exe",
+      "local_ip": "192.168.18.29",
+      "local_port": 61979,
+      "remote_ip": "44.206.50.68",
+      "remote_port": 443,
+      "status": "ESTABLISHED"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 0,
+      "process_name": "System Idle Process",
+      "local_ip": "127.0.0.1",
+      "local_port": 58291,
+      "remote_ip": "127.0.0.1",
+      "remote_port": 5000,
+      "status": "TIME_WAIT"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 0,
+      "process_name": "System Idle Process",
+      "local_ip": "127.0.0.1",
+      "local_port": 55997,
+      "remote_ip": "127.0.0.1",
+      "remote_port": 5000,
+      "status": "TIME_WAIT"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 3332,
+      "process_name": "chrome.exe",
+      "local_ip": "192.168.18.29",
+      "local_port": 52328,
+      "remote_ip": "140.82.113.26",
+      "remote_port": 443,
+      "status": "ESTABLISHED"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 0,
+      "process_name": "System Idle Process",
+      "local_ip": "127.0.0.1",
+      "local_port": 49462,
+      "remote_ip": "127.0.0.1",
+      "remote_port": 5000,
+      "status": "TIME_WAIT"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 0,
+      "process_name": "System Idle Process",
+      "local_ip": "127.0.0.1",
+      "local_port": 63091,
+      "remote_ip": "127.0.0.1",
+      "remote_port": 5000,
+      "status": "TIME_WAIT"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 0,
+      "process_name": "System Idle Process",
+      "local_ip": "127.0.0.1",
+      "local_port": 58704,
+      "remote_ip": "127.0.0.1",
+      "remote_port": 5000,
+      "status": "TIME_WAIT"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 0,
+      "process_name": "System Idle Process",
+      "local_ip": "127.0.0.1",
+      "local_port": 64182,
+      "remote_ip": "127.0.0.1",
+      "remote_port": 5000,
+      "status": "TIME_WAIT"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 0,
+      "process_name": "System Idle Process",
+      "local_ip": "2400:adc1:188:6b00:3831:9ad6:f2dd:1c40",
+      "local_port": 54724,
+      "remote_ip": "2a04:4e42:54::684",
+      "remote_port": 80,
+      "status": "TIME_WAIT"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 0,
+      "process_name": "System Idle Process",
+      "local_ip": "2400:adc1:188:6b00:3831:9ad6:f2dd:1c40",
+      "local_port": 60199,
+      "remote_ip": "2a04:4e42:54::684",
+      "remote_port": 80,
+      "status": "TIME_WAIT"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 0,
+      "process_name": "System Idle Process",
+      "local_ip": "127.0.0.1",
+      "local_port": 56902,
+      "remote_ip": "127.0.0.1",
+      "remote_port": 5000,
+      "status": "TIME_WAIT"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 0,
+      "process_name": "System Idle Process",
+      "local_ip": "127.0.0.1",
+      "local_port": 62224,
+      "remote_ip": "127.0.0.1",
+      "remote_port": 5000,
+      "status": "TIME_WAIT"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 0,
+      "process_name": "System Idle Process",
+      "local_ip": "127.0.0.1",
+      "local_port": 54761,
+      "remote_ip": "127.0.0.1",
+      "remote_port": 5000,
+      "status": "TIME_WAIT"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 0,
+      "process_name": "System Idle Process",
+      "local_ip": "127.0.0.1",
+      "local_port": 62379,
+      "remote_ip": "127.0.0.1",
+      "remote_port": 5000,
+      "status": "TIME_WAIT"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 0,
+      "process_name": "System Idle Process",
+      "local_ip": "127.0.0.1",
+      "local_port": 51049,
+      "remote_ip": "127.0.0.1",
+      "remote_port": 5000,
+      "status": "TIME_WAIT"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 0,
+      "process_name": "System Idle Process",
+      "local_ip": "127.0.0.1",
+      "local_port": 51476,
+      "remote_ip": "127.0.0.1",
+      "remote_port": 5000,
+      "status": "TIME_WAIT"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 0,
+      "process_name": "System Idle Process",
+      "local_ip": "127.0.0.1",
+      "local_port": 54435,
+      "remote_ip": "127.0.0.1",
+      "remote_port": 5000,
+      "status": "TIME_WAIT"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 0,
+      "process_name": "System Idle Process",
+      "local_ip": "127.0.0.1",
+      "local_port": 56581,
+      "remote_ip": "127.0.0.1",
+      "remote_port": 5000,
+      "status": "TIME_WAIT"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 0,
+      "process_name": "System Idle Process",
+      "local_ip": "127.0.0.1",
+      "local_port": 59979,
+      "remote_ip": "127.0.0.1",
+      "remote_port": 5000,
+      "status": "TIME_WAIT"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 0,
+      "process_name": "System Idle Process",
+      "local_ip": "127.0.0.1",
+      "local_port": 60556,
+      "remote_ip": "127.0.0.1",
+      "remote_port": 5000,
+      "status": "TIME_WAIT"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 0,
+      "process_name": "System Idle Process",
+      "local_ip": "127.0.0.1",
+      "local_port": 55741,
+      "remote_ip": "127.0.0.1",
+      "remote_port": 5000,
+      "status": "TIME_WAIT"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 0,
+      "process_name": "System Idle Process",
+      "local_ip": "127.0.0.1",
+      "local_port": 60773,
+      "remote_ip": "127.0.0.1",
+      "remote_port": 5000,
+      "status": "TIME_WAIT"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 0,
+      "process_name": "System Idle Process",
+      "local_ip": "127.0.0.1",
+      "local_port": 64225,
+      "remote_ip": "127.0.0.1",
+      "remote_port": 5000,
+      "status": "TIME_WAIT"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 0,
+      "process_name": "System Idle Process",
+      "local_ip": "127.0.0.1",
+      "local_port": 54487,
+      "remote_ip": "127.0.0.1",
+      "remote_port": 5000,
+      "status": "TIME_WAIT"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 0,
+      "process_name": "System Idle Process",
+      "local_ip": "127.0.0.1",
+      "local_port": 59936,
+      "remote_ip": "127.0.0.1",
+      "remote_port": 5000,
+      "status": "TIME_WAIT"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 0,
+      "process_name": "System Idle Process",
+      "local_ip": "127.0.0.1",
+      "local_port": 58457,
+      "remote_ip": "127.0.0.1",
+      "remote_port": 5000,
+      "status": "TIME_WAIT"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 0,
+      "process_name": "System Idle Process",
+      "local_ip": "127.0.0.1",
+      "local_port": 54222,
+      "remote_ip": "127.0.0.1",
+      "remote_port": 5000,
+      "status": "TIME_WAIT"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 0,
+      "process_name": "System Idle Process",
+      "local_ip": "127.0.0.1",
+      "local_port": 62724,
+      "remote_ip": "127.0.0.1",
+      "remote_port": 5000,
+      "status": "TIME_WAIT"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 3332,
+      "process_name": "chrome.exe",
+      "local_ip": "192.168.18.29",
+      "local_port": 58432,
+      "remote_ip": "18.214.148.173",
+      "remote_port": 443,
+      "status": "ESTABLISHED"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 3332,
+      "process_name": "chrome.exe",
+      "local_ip": "2400:adc1:188:6b00:3831:9ad6:f2dd:1c40",
+      "local_port": 51607,
+      "remote_ip": "2404:6800:4000:1025::bc",
+      "remote_port": 5228,
+      "status": "ESTABLISHED"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 0,
+      "process_name": "System Idle Process",
+      "local_ip": "127.0.0.1",
+      "local_port": 64244,
+      "remote_ip": "127.0.0.1",
+      "remote_port": 5000,
+      "status": "TIME_WAIT"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 0,
+      "process_name": "System Idle Process",
+      "local_ip": "127.0.0.1",
+      "local_port": 54565,
+      "remote_ip": "127.0.0.1",
+      "remote_port": 5000,
+      "status": "TIME_WAIT"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 8884,
+      "process_name": "svchost.exe",
+      "local_ip": "2400:adc1:188:6b00:3831:9ad6:f2dd:1c40",
+      "local_port": 50135,
+      "remote_ip": "2a04:4e42:54::684",
+      "remote_port": 80,
+      "status": "ESTABLISHED"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 0,
+      "process_name": "System Idle Process",
+      "local_ip": "127.0.0.1",
+      "local_port": 54876,
+      "remote_ip": "127.0.0.1",
+      "remote_port": 5000,
+      "status": "TIME_WAIT"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 0,
+      "process_name": "System Idle Process",
+      "local_ip": "127.0.0.1",
+      "local_port": 64842,
+      "remote_ip": "127.0.0.1",
+      "remote_port": 5000,
+      "status": "TIME_WAIT"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 0,
+      "process_name": "System Idle Process",
+      "local_ip": "127.0.0.1",
+      "local_port": 50414,
+      "remote_ip": "127.0.0.1",
+      "remote_port": 5000,
+      "status": "TIME_WAIT"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 0,
+      "process_name": "System Idle Process",
+      "local_ip": "127.0.0.1",
+      "local_port": 60245,
+      "remote_ip": "127.0.0.1",
+      "remote_port": 5000,
+      "status": "TIME_WAIT"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 3332,
+      "process_name": "chrome.exe",
+      "local_ip": "192.168.18.29",
+      "local_port": 52709,
+      "remote_ip": "184.196.8.167",
+      "remote_port": 443,
+      "status": "ESTABLISHED"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 0,
+      "process_name": "System Idle Process",
+      "local_ip": "127.0.0.1",
+      "local_port": 51198,
+      "remote_ip": "127.0.0.1",
+      "remote_port": 5000,
+      "status": "TIME_WAIT"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 0,
+      "process_name": "System Idle Process",
+      "local_ip": "127.0.0.1",
+      "local_port": 56260,
+      "remote_ip": "127.0.0.1",
+      "remote_port": 5000,
+      "status": "TIME_WAIT"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 0,
+      "process_name": "System Idle Process",
+      "local_ip": "127.0.0.1",
+      "local_port": 56351,
+      "remote_ip": "127.0.0.1",
+      "remote_port": 5000,
+      "status": "TIME_WAIT"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 0,
+      "process_name": "System Idle Process",
+      "local_ip": "127.0.0.1",
+      "local_port": 54511,
+      "remote_ip": "127.0.0.1",
+      "remote_port": 5000,
+      "status": "TIME_WAIT"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 0,
+      "process_name": "System Idle Process",
+      "local_ip": "127.0.0.1",
+      "local_port": 63455,
+      "remote_ip": "127.0.0.1",
+      "remote_port": 5000,
+      "status": "TIME_WAIT"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 0,
+      "process_name": "System Idle Process",
+      "local_ip": "127.0.0.1",
+      "local_port": 53900,
+      "remote_ip": "127.0.0.1",
+      "remote_port": 5000,
+      "status": "TIME_WAIT"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 0,
+      "process_name": "System Idle Process",
+      "local_ip": "127.0.0.1",
+      "local_port": 59775,
+      "remote_ip": "127.0.0.1",
+      "remote_port": 5000,
+      "status": "TIME_WAIT"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 0,
+      "process_name": "System Idle Process",
+      "local_ip": "127.0.0.1",
+      "local_port": 53592,
+      "remote_ip": "127.0.0.1",
+      "remote_port": 5000,
+      "status": "TIME_WAIT"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 8372,
+      "process_name": "svchost.exe",
+      "local_ip": "2400:adc1:188:6b00:3831:9ad6:f2dd:1c40",
+      "local_port": 59272,
+      "remote_ip": "2603:1040:a06:6::",
+      "remote_port": 443,
+      "status": "ESTABLISHED"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 0,
+      "process_name": "System Idle Process",
+      "local_ip": "127.0.0.1",
+      "local_port": 64090,
+      "remote_ip": "127.0.0.1",
+      "remote_port": 5000,
+      "status": "TIME_WAIT"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 0,
+      "process_name": "System Idle Process",
+      "local_ip": "127.0.0.1",
+      "local_port": 63661,
+      "remote_ip": "127.0.0.1",
+      "remote_port": 5000,
+      "status": "TIME_WAIT"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 0,
+      "process_name": "System Idle Process",
+      "local_ip": "127.0.0.1",
+      "local_port": 61153,
+      "remote_ip": "127.0.0.1",
+      "remote_port": 5000,
+      "status": "TIME_WAIT"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 0,
+      "process_name": "System Idle Process",
+      "local_ip": "127.0.0.1",
+      "local_port": 57594,
+      "remote_ip": "127.0.0.1",
+      "remote_port": 5000,
+      "status": "TIME_WAIT"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 0,
+      "process_name": "System Idle Process",
+      "local_ip": "127.0.0.1",
+      "local_port": 62012,
+      "remote_ip": "127.0.0.1",
+      "remote_port": 5000,
+      "status": "TIME_WAIT"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 19904,
+      "process_name": "python3.13.exe",
+      "local_ip": "127.0.0.1",
+      "local_port": 5000,
+      "remote_ip": "127.0.0.1",
+      "remote_port": 50133,
+      "status": "ESTABLISHED"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 3404,
+      "process_name": "chrome.exe",
+      "local_ip": "2400:adc1:188:6b00:3831:9ad6:f2dd:1c40",
+      "local_port": 54562,
+      "remote_ip": "2404:a140:5:a::2",
+      "remote_port": 443,
+      "status": "ESTABLISHED"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 0,
+      "process_name": "System Idle Process",
+      "local_ip": "127.0.0.1",
+      "local_port": 64976,
+      "remote_ip": "127.0.0.1",
+      "remote_port": 5000,
+      "status": "TIME_WAIT"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 0,
+      "process_name": "System Idle Process",
+      "local_ip": "127.0.0.1",
+      "local_port": 60362,
+      "remote_ip": "127.0.0.1",
+      "remote_port": 5000,
+      "status": "TIME_WAIT"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 0,
+      "process_name": "System Idle Process",
+      "local_ip": "2400:adc1:188:6b00:3831:9ad6:f2dd:1c40",
+      "local_port": 56962,
+      "remote_ip": "2a04:4e42:54::684",
+      "remote_port": 80,
+      "status": "TIME_WAIT"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 0,
+      "process_name": "System Idle Process",
+      "local_ip": "127.0.0.1",
+      "local_port": 58200,
+      "remote_ip": "127.0.0.1",
+      "remote_port": 5000,
+      "status": "TIME_WAIT"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 0,
+      "process_name": "System Idle Process",
+      "local_ip": "127.0.0.1",
+      "local_port": 56059,
+      "remote_ip": "127.0.0.1",
+      "remote_port": 5000,
+      "status": "TIME_WAIT"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 0,
+      "process_name": "System Idle Process",
+      "local_ip": "127.0.0.1",
+      "local_port": 63014,
+      "remote_ip": "127.0.0.1",
+      "remote_port": 5000,
+      "status": "TIME_WAIT"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 19904,
+      "process_name": "python3.13.exe",
+      "local_ip": "127.0.0.1",
+      "local_port": 5000,
+      "remote_ip": "127.0.0.1",
+      "remote_port": 58956,
+      "status": "ESTABLISHED"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 23068,
+      "process_name": "msedgewebview2.exe",
+      "local_ip": "192.168.18.29",
+      "local_port": 53774,
+      "remote_ip": "18.235.14.24",
+      "remote_port": 443,
+      "status": "ESTABLISHED"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 0,
+      "process_name": "System Idle Process",
+      "local_ip": "127.0.0.1",
+      "local_port": 63711,
+      "remote_ip": "127.0.0.1",
+      "remote_port": 5000,
+      "status": "TIME_WAIT"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 0,
+      "process_name": "System Idle Process",
+      "local_ip": "127.0.0.1",
+      "local_port": 56245,
+      "remote_ip": "127.0.0.1",
+      "remote_port": 5000,
+      "status": "TIME_WAIT"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 0,
+      "process_name": "System Idle Process",
+      "local_ip": "127.0.0.1",
+      "local_port": 54770,
+      "remote_ip": "127.0.0.1",
+      "remote_port": 5000,
+      "status": "TIME_WAIT"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 0,
+      "process_name": "System Idle Process",
+      "local_ip": "127.0.0.1",
+      "local_port": 56254,
+      "remote_ip": "127.0.0.1",
+      "remote_port": 5000,
+      "status": "TIME_WAIT"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 0,
+      "process_name": "System Idle Process",
+      "local_ip": "127.0.0.1",
+      "local_port": 51729,
+      "remote_ip": "127.0.0.1",
+      "remote_port": 5000,
+      "status": "TIME_WAIT"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 0,
+      "process_name": "System Idle Process",
+      "local_ip": "127.0.0.1",
+      "local_port": 58373,
+      "remote_ip": "127.0.0.1",
+      "remote_port": 5000,
+      "status": "TIME_WAIT"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 0,
+      "process_name": "System Idle Process",
+      "local_ip": "2400:adc1:188:6b00:3831:9ad6:f2dd:1c40",
+      "local_port": 53901,
+      "remote_ip": "2a04:4e42:54::684",
+      "remote_port": 80,
+      "status": "TIME_WAIT"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 0,
+      "process_name": "System Idle Process",
+      "local_ip": "127.0.0.1",
+      "local_port": 55821,
+      "remote_ip": "127.0.0.1",
+      "remote_port": 5000,
+      "status": "TIME_WAIT"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 26408,
+      "process_name": "Grammarly.Desktop.exe",
+      "local_ip": "127.0.0.1",
+      "local_port": 54431,
+      "remote_ip": "127.0.0.1",
+      "remote_port": 62462,
+      "status": "ESTABLISHED"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 0,
+      "process_name": "System Idle Process",
+      "local_ip": "127.0.0.1",
+      "local_port": 65379,
+      "remote_ip": "127.0.0.1",
+      "remote_port": 5000,
+      "status": "TIME_WAIT"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 0,
+      "process_name": "System Idle Process",
+      "local_ip": "127.0.0.1",
+      "local_port": 52851,
+      "remote_ip": "127.0.0.1",
+      "remote_port": 5000,
+      "status": "TIME_WAIT"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 0,
+      "process_name": "System Idle Process",
+      "local_ip": "127.0.0.1",
+      "local_port": 57645,
+      "remote_ip": "127.0.0.1",
+      "remote_port": 5000,
+      "status": "TIME_WAIT"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 0,
+      "process_name": "System Idle Process",
+      "local_ip": "127.0.0.1",
+      "local_port": 61346,
+      "remote_ip": "127.0.0.1",
+      "remote_port": 5000,
+      "status": "TIME_WAIT"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 31424,
+      "process_name": "msedgewebview2.exe",
+      "local_ip": "2400:adc1:188:6b00:3831:9ad6:f2dd:1c40",
+      "local_port": 59777,
+      "remote_ip": "2603:1046:c01:8ee::2",
+      "remote_port": 443,
+      "status": "ESTABLISHED"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 14248,
+      "process_name": "msedgewebview2.exe",
+      "local_ip": "127.0.0.1",
+      "local_port": 50133,
+      "remote_ip": "127.0.0.1",
+      "remote_port": 5000,
+      "status": "ESTABLISHED"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 0,
+      "process_name": "System Idle Process",
+      "local_ip": "127.0.0.1",
+      "local_port": 55127,
+      "remote_ip": "127.0.0.1",
+      "remote_port": 5000,
+      "status": "TIME_WAIT"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 0,
+      "process_name": "System Idle Process",
+      "local_ip": "2400:adc1:188:6b00:3831:9ad6:f2dd:1c40",
+      "local_port": 57772,
+      "remote_ip": "2a04:4e42:54::684",
+      "remote_port": 80,
+      "status": "TIME_WAIT"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 0,
+      "process_name": "System Idle Process",
+      "local_ip": "127.0.0.1",
+      "local_port": 62574,
+      "remote_ip": "127.0.0.1",
+      "remote_port": 5000,
+      "status": "TIME_WAIT"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 0,
+      "process_name": "System Idle Process",
+      "local_ip": "127.0.0.1",
+      "local_port": 61834,
+      "remote_ip": "127.0.0.1",
+      "remote_port": 5000,
+      "status": "TIME_WAIT"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 23068,
+      "process_name": "msedgewebview2.exe",
+      "local_ip": "192.168.18.29",
+      "local_port": 52577,
+      "remote_ip": "54.87.74.67",
+      "remote_port": 443,
+      "status": "ESTABLISHED"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 0,
+      "process_name": "System Idle Process",
+      "local_ip": "127.0.0.1",
+      "local_port": 49702,
+      "remote_ip": "127.0.0.1",
+      "remote_port": 5000,
+      "status": "TIME_WAIT"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 0,
+      "process_name": "System Idle Process",
+      "local_ip": "127.0.0.1",
+      "local_port": 64707,
+      "remote_ip": "127.0.0.1",
+      "remote_port": 5000,
+      "status": "TIME_WAIT"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 0,
+      "process_name": "System Idle Process",
+      "local_ip": "127.0.0.1",
+      "local_port": 55526,
+      "remote_ip": "127.0.0.1",
+      "remote_port": 5000,
+      "status": "TIME_WAIT"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 0,
+      "process_name": "System Idle Process",
+      "local_ip": "127.0.0.1",
+      "local_port": 62753,
+      "remote_ip": "127.0.0.1",
+      "remote_port": 5000,
+      "status": "TIME_WAIT"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 0,
+      "process_name": "System Idle Process",
+      "local_ip": "127.0.0.1",
+      "local_port": 59944,
+      "remote_ip": "127.0.0.1",
+      "remote_port": 5000,
+      "status": "TIME_WAIT"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 0,
+      "process_name": "System Idle Process",
+      "local_ip": "2400:adc1:188:6b00:3831:9ad6:f2dd:1c40",
+      "local_port": 50134,
+      "remote_ip": "2a04:4e42:54::684",
+      "remote_port": 80,
+      "status": "TIME_WAIT"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 14248,
+      "process_name": "msedgewebview2.exe",
+      "local_ip": "2400:adc1:188:6b00:3831:9ad6:f2dd:1c40",
+      "local_port": 49671,
+      "remote_ip": "2a06:98c1:52::3",
+      "remote_port": 443,
+      "status": "ESTABLISHED"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 0,
+      "process_name": "System Idle Process",
+      "local_ip": "127.0.0.1",
+      "local_port": 61564,
+      "remote_ip": "127.0.0.1",
+      "remote_port": 5000,
+      "status": "TIME_WAIT"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 0,
+      "process_name": "System Idle Process",
+      "local_ip": "127.0.0.1",
+      "local_port": 62221,
+      "remote_ip": "127.0.0.1",
+      "remote_port": 5000,
+      "status": "TIME_WAIT"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 0,
+      "process_name": "System Idle Process",
+      "local_ip": "127.0.0.1",
+      "local_port": 58337,
+      "remote_ip": "127.0.0.1",
+      "remote_port": 5000,
+      "status": "TIME_WAIT"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 0,
+      "process_name": "System Idle Process",
+      "local_ip": "127.0.0.1",
+      "local_port": 63555,
+      "remote_ip": "127.0.0.1",
+      "remote_port": 5000,
+      "status": "TIME_WAIT"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 0,
+      "process_name": "System Idle Process",
+      "local_ip": "127.0.0.1",
+      "local_port": 62285,
+      "remote_ip": "127.0.0.1",
+      "remote_port": 5000,
+      "status": "TIME_WAIT"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 0,
+      "process_name": "System Idle Process",
+      "local_ip": "127.0.0.1",
+      "local_port": 62005,
+      "remote_ip": "127.0.0.1",
+      "remote_port": 5000,
+      "status": "TIME_WAIT"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 0,
+      "process_name": "System Idle Process",
+      "local_ip": "127.0.0.1",
+      "local_port": 61849,
+      "remote_ip": "127.0.0.1",
+      "remote_port": 5000,
+      "status": "TIME_WAIT"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 0,
+      "process_name": "System Idle Process",
+      "local_ip": "2400:adc1:188:6b00:3831:9ad6:f2dd:1c40",
+      "local_port": 51730,
+      "remote_ip": "2a04:4e42:54::684",
+      "remote_port": 80,
+      "status": "TIME_WAIT"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 0,
+      "process_name": "System Idle Process",
+      "local_ip": "127.0.0.1",
+      "local_port": 57258,
+      "remote_ip": "127.0.0.1",
+      "remote_port": 5000,
+      "status": "TIME_WAIT"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 3332,
+      "process_name": "chrome.exe",
+      "local_ip": "192.168.18.29",
+      "local_port": 52515,
+      "remote_ip": "57.144.149.32",
+      "remote_port": 5222,
+      "status": "ESTABLISHED"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 0,
+      "process_name": "System Idle Process",
+      "local_ip": "2400:adc1:188:6b00:3831:9ad6:f2dd:1c40",
+      "local_port": 65110,
+      "remote_ip": "2a04:4e42:54::684",
+      "remote_port": 80,
+      "status": "TIME_WAIT"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 0,
+      "process_name": "System Idle Process",
+      "local_ip": "127.0.0.1",
+      "local_port": 53620,
+      "remote_ip": "127.0.0.1",
+      "remote_port": 5000,
+      "status": "TIME_WAIT"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 0,
+      "process_name": "System Idle Process",
+      "local_ip": "127.0.0.1",
+      "local_port": 57771,
+      "remote_ip": "127.0.0.1",
+      "remote_port": 5000,
+      "status": "TIME_WAIT"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 0,
+      "process_name": "System Idle Process",
+      "local_ip": "127.0.0.1",
+      "local_port": 57790,
+      "remote_ip": "127.0.0.1",
+      "remote_port": 5000,
+      "status": "TIME_WAIT"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 0,
+      "process_name": "System Idle Process",
+      "local_ip": "127.0.0.1",
+      "local_port": 50072,
+      "remote_ip": "127.0.0.1",
+      "remote_port": 5000,
+      "status": "TIME_WAIT"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 0,
+      "process_name": "System Idle Process",
+      "local_ip": "127.0.0.1",
+      "local_port": 49776,
+      "remote_ip": "127.0.0.1",
+      "remote_port": 5000,
+      "status": "TIME_WAIT"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 0,
+      "process_name": "System Idle Process",
+      "local_ip": "127.0.0.1",
+      "local_port": 52005,
+      "remote_ip": "127.0.0.1",
+      "remote_port": 5000,
+      "status": "TIME_WAIT"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 0,
+      "process_name": "System Idle Process",
+      "local_ip": "127.0.0.1",
+      "local_port": 60163,
+      "remote_ip": "127.0.0.1",
+      "remote_port": 5000,
+      "status": "TIME_WAIT"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 0,
+      "process_name": "System Idle Process",
+      "local_ip": "2400:adc1:188:6b00:3831:9ad6:f2dd:1c40",
+      "local_port": 54723,
+      "remote_ip": "2a04:4e42:54::684",
+      "remote_port": 80,
+      "status": "TIME_WAIT"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 0,
+      "process_name": "System Idle Process",
+      "local_ip": "127.0.0.1",
+      "local_port": 60611,
+      "remote_ip": "127.0.0.1",
+      "remote_port": 5000,
+      "status": "TIME_WAIT"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 3332,
+      "process_name": "chrome.exe",
+      "local_ip": "2400:adc1:188:6b00:3831:9ad6:f2dd:1c40",
+      "local_port": 61164,
+      "remote_ip": "2404:6800:4000:1027::5f",
+      "remote_port": 443,
+      "status": "FIN_WAIT1"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 0,
+      "process_name": "System Idle Process",
+      "local_ip": "127.0.0.1",
+      "local_port": 58959,
+      "remote_ip": "127.0.0.1",
+      "remote_port": 5000,
+      "status": "TIME_WAIT"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 0,
+      "process_name": "System Idle Process",
+      "local_ip": "127.0.0.1",
+      "local_port": 49976,
+      "remote_ip": "127.0.0.1",
+      "remote_port": 5000,
+      "status": "TIME_WAIT"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 0,
+      "process_name": "System Idle Process",
+      "local_ip": "127.0.0.1",
+      "local_port": 50796,
+      "remote_ip": "127.0.0.1",
+      "remote_port": 5000,
+      "status": "TIME_WAIT"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 0,
+      "process_name": "System Idle Process",
+      "local_ip": "127.0.0.1",
+      "local_port": 56200,
+      "remote_ip": "127.0.0.1",
+      "remote_port": 5000,
+      "status": "TIME_WAIT"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 3332,
+      "process_name": "chrome.exe",
+      "local_ip": "2400:adc1:188:6b00:3831:9ad6:f2dd:1c40",
+      "local_port": 52360,
+      "remote_ip": "2001:4860:482a:700::",
+      "remote_port": 443,
+      "status": "ESTABLISHED"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 0,
+      "process_name": "System Idle Process",
+      "local_ip": "127.0.0.1",
+      "local_port": 55185,
+      "remote_ip": "127.0.0.1",
+      "remote_port": 5000,
+      "status": "TIME_WAIT"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 0,
+      "process_name": "System Idle Process",
+      "local_ip": "127.0.0.1",
+      "local_port": 55302,
+      "remote_ip": "127.0.0.1",
+      "remote_port": 5000,
+      "status": "TIME_WAIT"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 0,
+      "process_name": "System Idle Process",
+      "local_ip": "127.0.0.1",
+      "local_port": 57925,
+      "remote_ip": "127.0.0.1",
+      "remote_port": 5000,
+      "status": "TIME_WAIT"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 3332,
+      "process_name": "chrome.exe",
+      "local_ip": "2400:adc1:188:6b00:3831:9ad6:f2dd:1c40",
+      "local_port": 51014,
+      "remote_ip": "2001:4860:482a:700::",
+      "remote_port": 443,
+      "status": "ESTABLISHED"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 0,
+      "process_name": "System Idle Process",
+      "local_ip": "127.0.0.1",
+      "local_port": 50788,
+      "remote_ip": "127.0.0.1",
+      "remote_port": 5000,
+      "status": "TIME_WAIT"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 0,
+      "process_name": "System Idle Process",
+      "local_ip": "127.0.0.1",
+      "local_port": 64454,
+      "remote_ip": "127.0.0.1",
+      "remote_port": 5000,
+      "status": "TIME_WAIT"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 23068,
+      "process_name": "msedgewebview2.exe",
+      "local_ip": "192.168.18.29",
+      "local_port": 53296,
+      "remote_ip": "44.214.103.113",
+      "remote_port": 443,
+      "status": "ESTABLISHED"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 0,
+      "process_name": "System Idle Process",
+      "local_ip": "127.0.0.1",
+      "local_port": 62463,
+      "remote_ip": "127.0.0.1",
+      "remote_port": 5000,
+      "status": "TIME_WAIT"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 0,
+      "process_name": "System Idle Process",
+      "local_ip": "127.0.0.1",
+      "local_port": 51358,
+      "remote_ip": "127.0.0.1",
+      "remote_port": 5000,
+      "status": "TIME_WAIT"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 0,
+      "process_name": "System Idle Process",
+      "local_ip": "127.0.0.1",
+      "local_port": 56727,
+      "remote_ip": "127.0.0.1",
+      "remote_port": 5000,
+      "status": "TIME_WAIT"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 3332,
+      "process_name": "chrome.exe",
+      "local_ip": "192.168.18.29",
+      "local_port": 58099,
+      "remote_ip": "18.233.125.93",
+      "remote_port": 443,
+      "status": "ESTABLISHED"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 0,
+      "process_name": "System Idle Process",
+      "local_ip": "127.0.0.1",
+      "local_port": 56960,
+      "remote_ip": "127.0.0.1",
+      "remote_port": 5000,
+      "status": "TIME_WAIT"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 3332,
+      "process_name": "chrome.exe",
+      "local_ip": "192.168.18.29",
+      "local_port": 54486,
+      "remote_ip": "3.160.17.49",
+      "remote_port": 443,
+      "status": "ESTABLISHED"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 7688,
+      "process_name": "msedgewebview2.exe",
+      "local_ip": "2400:adc1:188:6b00:3831:9ad6:f2dd:1c40",
+      "local_port": 49778,
+      "remote_ip": "2603:1046:c01:904::2",
+      "remote_port": 443,
+      "status": "ESTABLISHED"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 0,
+      "process_name": "System Idle Process",
+      "local_ip": "2400:adc1:188:6b00:3831:9ad6:f2dd:1c40",
+      "local_port": 56838,
+      "remote_ip": "2620:1ec:50::17",
+      "remote_port": 443,
+      "status": "TIME_WAIT"
+    },
+    {
+      "timestamp": "2027-01-02T12:31:31.695531+00:00",
+      "pid": 0,
+      "process_name": "System Idle Process",
+      "local_ip": "127.0.0.1",
+      "local_port": 64106,
+      "remote_ip": "127.0.0.1",
+      "remote_port": 5000,
+      "status": "TIME_WAIT"
+    }
+  ],
+  "alerts": [
+    {
+      "id": 1,
+      "timestamp": "17:29:49",
+      "rule": "RAPID_FILE_EDITS",
+      "severity": "CRITICAL",
+      "pid": 4820,
+      "process_name": "python.exe",
+      "message": "Rapid file activity: 8 edits in 10s (last: D:\\test\\file_7.txt)",
+      "status": "OPEN"
+    },
+    {
+      "id": 2,
+      "timestamp": "17:29:49",
+      "rule": "UNAUTHORIZED_PORT",
+      "severity": "CRITICAL",
+      "pid": 3104,
+      "process_name": "nc.exe",
+      "message": "Connection to suspicious port 4444 (192.168.1.50) by nc.exe",
+      "status": "OPEN"
+    },
+    {
+      "id": 3,
+      "timestamp": "17:29:49",
+      "rule": "CPU_SPIKE",
+      "severity": "HIGH",
+      "pid": 1952,
+      "process_name": "worker.exe",
+      "message": "High CPU usage detected: worker.exe (PID 1952) at 91.4%",
+      "status": "RESOLVED"
+    }
+  ],
+  "last_50_action_logs": [
+    {
+      "timestamp": "2027-01-02 17:31:11",
+      "pid": 25980,
+      "name": "chrome.exe",
+      "action": "KILL",
+      "mode": "MANUAL",
+      "result": "SIMULATED",
+      "reason": "Dry-Run: simulated KILL on chrome.exe (PID 25980)"
+    },
+    {
+      "timestamp": "2027-01-02 17:30:53",
+      "pid": 1952,
+      "name": "unknown",
+      "action": "KILL",
+      "mode": "MANUAL",
+      "result": "SIMULATED",
+      "reason": "Dry-Run: simulated KILL on unknown (PID 1952)"
+    },
+    {
+      "timestamp": "2027-01-02 17:30:41",
+      "pid": 3104,
+      "name": "unknown",
+      "action": "KILL",
+      "mode": "MANUAL",
+      "result": "SIMULATED",
+      "reason": "Dry-Run: simulated KILL on unknown (PID 3104)"
+    },
+    {
+      "timestamp": "2027-01-02 17:30:37",
+      "pid": 4820,
+      "name": "svchost.exe",
+      "action": "KILL",
+      "mode": "MANUAL",
+      "result": "BLOCKED",
+      "reason": "Protected by OS"
+    },
+    {
+      "timestamp": "2027-01-02 17:30:33",
+      "pid": 4820,
+      "name": "svchost.exe",
+      "action": "SUSPEND",
+      "mode": "MANUAL",
+      "result": "BLOCKED",
+      "reason": "Protected by OS"
+    },
+    {
+      "timestamp": "2027-01-02 17:30:26",
+      "pid": 3104,
+      "name": "unknown",
+      "action": "SUSPEND",
+      "mode": "MANUAL",
+      "result": "SIMULATED",
+      "reason": "Dry-Run: simulated SUSPEND on unknown (PID 3104)"
+    }
+  ]
+}
